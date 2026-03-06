@@ -1,0 +1,1 @@
+{"version":3,"file":"Board.d.ts","sourceRoot":"","sources":["../../../src/model/Board.ts"],"names":[],"mappings":"AAAA,OAAO,EAAE,IAAI,EAAE,MAAM,QAAQ,CAAC;AAE9B,MAAM,MAAM,KAAK,CAAC,CAAC,IAAI;IACrB,MAAM,EAAE,CAAC,EAAE,EAAE,CAAC;IACd,IAAI,EAAE,IAAI,CAAC,CAAC,CAAC,CAAC;CACf,CAAC"}

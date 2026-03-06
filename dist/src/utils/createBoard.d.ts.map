@@ -1,0 +1,1 @@
+{"version":3,"file":"createBoard.d.ts","sourceRoot":"","sources":["../../../src/utils/createBoard.ts"],"names":[],"mappings":"AACA,OAAO,EAAE,IAAI,EAAE,MAAM,eAAe,CAAC;AACrC,OAAO,EAAE,KAAK,EAAE,MAAM,gBAAgB,CAAC;AAEvC,MAAM,CAAC,OAAO,WAAW,CAAC,EACxB,IAAI,EAAE,IAAI,CAAC,CAAC,CAAC,EACb,IAAI,EAAE,MAAM,EACZ,OAAO,EAAE,MAAM,GACd,KAAK,CAAC,CAAC,CAAC,CAcV"}
