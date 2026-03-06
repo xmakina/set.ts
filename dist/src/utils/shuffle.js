@@ -1,4 +1,4 @@
-function shuffle(arr, rng) {
+export default function (arr, rng) {
     const a = [...arr];
     for (let i = a.length - 1; i > 0; i--) {
         const j = Math.floor(rng() * (i + 1));

@@ -1,9 +1,9 @@
-const SHAPES = ["oval", "squiggle", "diamond"] as const;
-const COLORS = ["red", "green", "purple"] as const;
-const NUMBERS = [1, 2, 3] as const;
-const SHADINGS = ["solid", "striped", "open"] as const;
+export const SHAPES = ["circle", "rectangle", "diamond"] as const;
+export const COLORS = ["red", "green", "purple"] as const;
+export const NUMBERS = [1, 2, 3] as const;
+export const SHADINGS = ["solid", "striped", "open"] as const;
 
-export type Shape = "oval" | "squiggle" | "diamond";
+export type Shape = "circle" | "rectangle" | "diamond";
 export type Color = "red" | "green" | "purple";
 export type NumberValue = 1 | 2 | 3;
 export type Shading = "solid" | "striped" | "open";

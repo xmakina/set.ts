@@ -1,5 +1,5 @@
 export default function () {
-    const shapes = ["oval", "squiggle", "diamond"];
+    const shapes = ["circle", "rectangle", "diamond"];
     const colors = ["red", "green", "purple"];
     const numbers = [1, 2, 3];
     const shadings = ["solid", "striped", "open"];

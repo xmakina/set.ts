@@ -1,4 +1,8 @@
-export type Shape = "oval" | "squiggle" | "diamond";
+export declare const SHAPES: readonly ["circle", "rectangle", "diamond"];
+export declare const COLORS: readonly ["red", "green", "purple"];
+export declare const NUMBERS: readonly [1, 2, 3];
+export declare const SHADINGS: readonly ["solid", "striped", "open"];
+export type Shape = "circle" | "rectangle" | "diamond";
 export type Color = "red" | "green" | "purple";
 export type NumberValue = 1 | 2 | 3;
 export type Shading = "solid" | "striped" | "open";

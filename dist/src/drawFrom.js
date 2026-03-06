@@ -1,5 +1,5 @@
 import getBetween from "./utils/between";
-import { mulberry32 } from "./utils/mulberry32";
+import mulberry32 from "./utils/mulberry32";
 export default function drawFrom({ deck, seed }) {
     const rng = mulberry32(seed);
     const nextCardIndex = getBetween(rng)(deck.length - 1);

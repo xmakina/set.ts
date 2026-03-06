@@ -1,7 +1,8 @@
 import countSets from "./countSets";
 import createSetCards from "./createSetCards";
 import { encode } from "./model/SetCard";
-import { mulberry32 } from "./utils/mulberry32";
+import mulberry32 from "./utils/mulberry32";
+import shuffle from "./utils/shuffle";
 export default function (size, targetSets, seed = 1) {
     const deck = createSetCards().map(encode);
     const rng = mulberry32(seed);

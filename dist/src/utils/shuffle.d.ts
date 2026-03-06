@@ -1,2 +1,2 @@
-declare function shuffle<T>(arr: T[], rng: () => number): T[];
+export default function <T>(arr: T[], rng: () => number): T[];
 //# sourceMappingURL=shuffle.d.ts.map

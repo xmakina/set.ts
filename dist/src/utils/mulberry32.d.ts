@@ -1,2 +1,2 @@
-export declare function mulberry32(seed: number): () => number;
+export default function (seed: number): () => number;
 //# sourceMappingURL=mulberry32.d.ts.map

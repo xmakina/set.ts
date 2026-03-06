@@ -1,7 +1,7 @@
-const SHAPES = ["oval", "squiggle", "diamond"];
-const COLORS = ["red", "green", "purple"];
-const NUMBERS = [1, 2, 3];
-const SHADINGS = ["solid", "striped", "open"];
+export const SHAPES = ["circle", "rectangle", "diamond"];
+export const COLORS = ["red", "green", "purple"];
+export const NUMBERS = [1, 2, 3];
+export const SHADINGS = ["solid", "striped", "open"];
 export function encode(card) {
     return [
         SHAPES.indexOf(card.shape),

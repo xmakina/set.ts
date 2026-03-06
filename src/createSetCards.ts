@@ -7,7 +7,7 @@ import type {
 } from "./model/SetCard";
 
 export default function (): SetCard[] {
-  const shapes: Shape[] = ["oval", "squiggle", "diamond"];
+  const shapes: Shape[] = ["circle", "rectangle", "diamond"];
   const colors: Color[] = ["red", "green", "purple"];
   const numbers: NumberValue[] = [1, 2, 3];
   const shadings: Shading[] = ["solid", "striped", "open"];
