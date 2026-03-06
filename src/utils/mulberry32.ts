@@ -1,4 +1,4 @@
-export function mulberry32(seed: number) {
+export default function (seed: number) {
   let t = seed;
   return function () {
     t += 0x6d2b79f5;

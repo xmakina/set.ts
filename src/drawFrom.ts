@@ -1,7 +1,7 @@
 import getBetween from "./utils/between";
 import { Deck } from "./model/Deck";
 import { DrawResult } from "./model/DrawResult";
-import { mulberry32 } from "./utils/mulberry32";
+import mulberry32 from "./utils/mulberry32";
 
 export default function drawFrom<T>({ deck, seed }: Deck<T>): DrawResult<T> {
   const rng = mulberry32(seed);
