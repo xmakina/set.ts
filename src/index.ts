@@ -1,3 +1,4 @@
 import buildPuzzle from "./buildPuzzle";
+import isSet from "./isSet";
 
-export { buildPuzzle };
+export { buildPuzzle, isSet };

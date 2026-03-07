@@ -1,3 +1,4 @@
 import buildPuzzle from "./buildPuzzle";
-export { buildPuzzle };
+import isSet from "./isSet";
+export { buildPuzzle, isSet };
 //# sourceMappingURL=index.d.ts.map
